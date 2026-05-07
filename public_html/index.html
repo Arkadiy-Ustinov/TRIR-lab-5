@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!--
+25ВП1
+Устинов А.А.
+24 вариант
+5 л/р
+-->
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Moving letters</title>
+        <link rel="stylesheet" type="text/css" href="css/styles.css">
+        <link rel="icon" href="data:/">
+        <script src="js/jquery-4.0.0.min.js"></script>
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        <div class="topic">
+            <div class="header">Лабораторная работа №5</div>
+            <div class="header">Выполнил</div>
+            <div>Устинов А.А. 25ВП1</div>
+            <div>24 вариант</div>
+            <div class="header">Задание</div>
+            <div>По экрану хаотично перемещаются буквы. 
+                При столкновении они объединяются, порождая слоги или слова. 
+                Стартовое количество букв, и их размер задает пользователь. 
+                При нажатии на кнопку СБРОСИТЬ, 
+                все слоги и слова распадаются на буквы, 
+                которые снова начинают хаотично перемещаться по экрану.
+            </div>
+        </div>
+
+        <div class="mainMenu">
+            <div id="controls">
+            <label>Количество букв:</label>
+            <input type="number" id="letterCount" value="15" min="1" max="50">
+            
+            <label>Размер шрифта (px):</label>
+            <input type="number" id="fontSize" value="24" min="10" max="100">
+            
+            <button id="btnStart">СТАРТ</button>
+            <button id="btnRestart">СБРОСИТЬ</button>
+        </div>
+    </div>
+
+    <div id="screen"></div>
+    </body>
+</html>
